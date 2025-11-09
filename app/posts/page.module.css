@@ -1,0 +1,13 @@
+.post {
+  width: 70%;
+}
+@media (max-width: 600px) {
+  .post {
+    width: 100%;
+  }
+}
+@media (max-width: 900px) {
+  .post {
+    width: 85%;
+  }
+}
